@@ -6,6 +6,14 @@ A full-stack collaboration platform for project management, real-time teamwork, 
 
 ---
 
+## 🎬 Demo Video
+
+https://github.com/user-attachments/assets/a5f70e90-abd0-4857-bff9-41f3269857b9
+
+▶️ **[Download the full-quality video (MP4)](media/productivity-hub-demo.mp4)**
+
+---
+
 ## 📌 Overview
 
 Centralized workspace to manage projects, tasks, files, and real-time collaboration using REST APIs, WebSockets, and background schedulers.
@@ -152,7 +160,6 @@ spring.jpa.hibernate.ddl-auto=update
 
 Active development
 Academic & demonstration project
-
 
 
 
